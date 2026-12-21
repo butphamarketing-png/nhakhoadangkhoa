@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import type { BreadcrumbItem, ServiceCategory, ServiceItem } from "@/lib/services/types";
 import { categoryPath, servicePath } from "@/lib/services/slug";
 
-const SITE = "Nha Khoa Đăng Khoa";
+const SITE = "Nha Khoa DR. Khoa";
 
 type Props = {
   title: string;

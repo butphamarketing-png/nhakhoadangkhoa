@@ -51,7 +51,7 @@ export default function WhyChooseSection() {
             <div className="gradient-border rounded-[24px] p-[2px] overflow-hidden shadow-xl">
               <MediaFrame
                 src={whyChooseImage}
-                alt="Không gian phòng khám Nha Khoa Đăng Khoa"
+                alt="Không gian phòng khám Nha Khoa DR. Khoa"
                 aspect="video"
                 className="rounded-[22px]"
               />

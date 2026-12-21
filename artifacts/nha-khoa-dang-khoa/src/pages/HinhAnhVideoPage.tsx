@@ -39,7 +39,7 @@ export default function HinhAnhVideoPage() {
             Hình Ảnh <span className="text-[#C89B3C]">Và Video</span>
           </>
         }
-        subtitle="Khám phá hoạt động, trang thiết bị và không gian Nha Khoa Đăng Khoa"
+        subtitle="Khám phá hoạt động, trang thiết bị và không gian Nha Khoa DR. Khoa"
       />
 
       <section className="section-padding bg-white">

@@ -24,7 +24,7 @@ const STEPS = [
 const FAQS = [
   { q: "Cấy implant có đau không?", a: "Không. Quy trình thực hiện dưới gây tê cục bộ. Sau khi hết tê có thể hơi ê nhẹ, kiểm soát dễ dàng bằng thuốc giảm đau." },
   { q: "Implant bao lâu thì xong?", a: "Đặt trụ: 30–60 phút. Toàn bộ quá trình hoàn thiện mão sứ: 3–6 tháng tùy khả năng liền xương." },
-  { q: "Loại implant nào tốt nhất?", a: "Tại Nha Khoa Đăng Khoa sử dụng Straumann (Thụy Sĩ), Osstem (Hàn Quốc) — các hãng uy tín toàn cầu." },
+  { q: "Loại implant nào tốt nhất?", a: "Tại Nha Khoa DR. Khoa sử dụng Straumann (Thụy Sĩ), Osstem (Hàn Quốc) — các hãng uy tín toàn cầu." },
   { q: "Chi phí implant bao nhiêu?", a: "Từ 15.000.000đ trọn gói (trụ + abutment + mão sứ zirconia). Hỗ trợ trả góp 0% lãi suất." },
   { q: "Có cần nghỉ làm sau phẫu thuật không?", a: "Thường nghỉ 1–2 ngày để hồi phục. Nhiều người làm việc bình thường ngay hôm sau." },
 ];

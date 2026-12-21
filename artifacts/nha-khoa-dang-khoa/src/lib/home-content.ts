@@ -23,7 +23,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   {
     id: "cover-page",
     src: IMAGES.heroSlides.coverPage,
-    alt: "Nha Khoa Đăng Khoa — Địa chỉ nha khoa uy tín hàng đầu Tây Ninh",
+    alt: "Nha Khoa DR. Khoa — Địa chỉ nha khoa uy tín hàng đầu Tây Ninh",
   },
 ];
 
@@ -49,7 +49,7 @@ export const HOME_DOCTORS = [
       "BSCKII Răng Hàm Mặt — ĐH Y Dược Cần Thơ",
       "Chứng chỉ chỉnh hình răng mặt — BV RHM TP.HCM",
       "Bác sĩ chuyên sâu chỉnh nha",
-      "Đơn vị công tác: Nha Khoa Đăng Khoa — Tây Ninh",
+      "Đơn vị công tác: Nha Khoa DR. Khoa — Tây Ninh",
     ],
   },
 ];
@@ -97,7 +97,7 @@ export const TESTIMONIAL_TABS = [
       {
         id: "testimonial1",
         name: "Khách hàng 1",
-        role: "Khách hàng Đăng Khoa",
+        role: "Khách hàng DR. Khoa",
         condition: "Trước & sau điều trị",
         quote: "Rất hài lòng với kết quả điều trị.",
         ratingLabel: "Rất tốt",
@@ -106,7 +106,7 @@ export const TESTIMONIAL_TABS = [
       {
         id: "testimonial2",
         name: "Khách hàng 2",
-        role: "Khách hàng Đăng Khoa",
+        role: "Khách hàng DR. Khoa",
         condition: "Trước & sau điều trị",
         quote: "Bác sĩ tư vấn rất kỹ lưỡng.",
         ratingLabel: "Hài lòng",
@@ -115,7 +115,7 @@ export const TESTIMONIAL_TABS = [
       {
         id: "testimonial3",
         name: "Khách hàng 3",
-        role: "Khách hàng Đăng Khoa",
+        role: "Khách hàng DR. Khoa",
         condition: "Trước & sau điều trị",
         quote: "Kết quả vượt mong đợi!",
         ratingLabel: "Hài lòng",
@@ -283,7 +283,7 @@ export const GALLERY_TESTIMONIALS = [
 export const HOME_TESTIMONIALS = [
   {
     id: "truoc-sau",
-    name: "Khách hàng Đăng Khoa",
+    name: "Khách hàng DR. Khoa",
     image: IMAGES.testimonials.truocSau,
     href: "/truoc-sau",
   },

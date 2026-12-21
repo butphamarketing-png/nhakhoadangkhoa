@@ -152,7 +152,7 @@ function trimMeta(text: string, max = 160): string {
 }
 
 export function autoSeoFields(name: string, excerpt: string, categoryName: string) {
-  const site = "Nha Khoa Đăng Khoa";
+  const site = "Nha Khoa DR. Khoa";
   const seoTitle = trimMeta(`${name} | ${categoryName} — ${site}`, 60);
   const seoDescription = trimMeta(
     excerpt ||

@@ -1,5 +1,5 @@
 /**
- * Bảng giá Nha Khoa Đăng Khoa — 10 nhóm, 61 dịch vụ (theo bảng giá phòng khám)
+ * Bảng giá Nha Khoa DR. Khoa — 10 nhóm, 61 dịch vụ (theo bảng giá phòng khám)
  */
 
 export type PricingCatalogItem = { id: string; name: string; defaultPrice: string };

@@ -176,7 +176,7 @@ export default function HeroSlideshowEditor({ slides, onChange }: Props) {
                   <Input
                     value={slide.alt}
                     onChange={(e) => update(i, { alt: e.target.value })}
-                    placeholder="VD: Nha Khoa Đăng Khoa — phòng khám Tây Ninh"
+                    placeholder="VD: Nha Khoa DR. Khoa — phòng khám Tây Ninh"
                     className="mt-1 rounded-xl text-sm"
                   />
                 </div>

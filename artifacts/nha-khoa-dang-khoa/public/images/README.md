@@ -1,4 +1,4 @@
-# Ảnh Nha Khoa Đăng Khoa
+# Ảnh Nha Khoa DR. Khoa
 
 ## Hero slideshow
 

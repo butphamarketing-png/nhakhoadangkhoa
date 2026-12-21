@@ -1,4 +1,4 @@
-const SITE = "Nha Khoa Đăng Khoa";
+const SITE = "Nha Khoa DR. Khoa";
 const CITY = "Tây Ninh";
 
 type CategoryContext = {

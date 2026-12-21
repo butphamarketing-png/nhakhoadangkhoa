@@ -16,7 +16,7 @@ export type CareersCms = {
 
 export const DEFAULT_CAREERS: CareersCms = {
   intro:
-    "Gia nhập đội ngũ Nha Khoa Đăng Khoa — môi trường chuyên nghiệp, cơ hội phát triển nghề nghiệp bền vững.",
+    "Gia nhập đội ngũ Nha Khoa DR. Khoa — môi trường chuyên nghiệp, cơ hội phát triển nghề nghiệp bền vững.",
   jobs: [
     { title: "Bác sĩ Răng Hàm Mặt", dept: "Chuyên môn", type: "Toàn thời gian", level: "Senior", color: "#C89B3C" },
     { title: "Bác sĩ Chỉnh Nha", dept: "Chỉnh nha", type: "Toàn thời gian", level: "Mid-Senior", color: "#2563eb" },

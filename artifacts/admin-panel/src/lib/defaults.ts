@@ -3,8 +3,8 @@ import { PRICING_CATALOG } from "@website/lib/pricing-catalog";
 import { BRAND_HOURS_SUMMARY } from "@website/lib/brand-hours";
 
 export const DEFAULT_SITE: SiteSettings = {
-  name: "HỆ THỐNG NHA KHOA ĐĂNG KHOA",
-  shortName: "Nha Khoa Đăng Khoa",
+  name: "HỆ THỐNG NHA KHOA DR. KHOA",
+  shortName: "Nha Khoa DR. Khoa",
   slogan: "Uy tín – Chất lượng – Tận tâm",
   hotline: "08.86.86.87.86",
   hotlineRaw: "0886868786",

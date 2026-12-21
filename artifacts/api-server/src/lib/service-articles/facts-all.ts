@@ -40,9 +40,9 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       aftercare:
         "Sau khám, duy trì đánh răng 2 lần/ngày với kem có fluor và dùng chỉ nha khoa hàng ngày. Hạn chế đường liên tục giữa các bữa ăn và tái khám đúng hẹn dù không đau. Ghi chú các câu hỏi phát sinh để trao đổi ở lần sau.",
       pricing:
-        "Chi phí phụ thuộc mức độ khám, số phim X-quang và dịch vụ kèm theo trong cùng buổi. Nha Khoa Đăng Khoa báo giá trước khi thực hiện thêm hạng mục ngoài gói khám cơ bản. Bạn nhận phiếu tóm tắt điều trị và dự kiến chi phí các bước tiếp theo.",
+        "Chi phí phụ thuộc mức độ khám, số phim X-quang và dịch vụ kèm theo trong cùng buổi. Nha Khoa DR. Khoa báo giá trước khi thực hiện thêm hạng mục ngoài gói khám cơ bản. Bạn nhận phiếu tóm tắt điều trị và dự kiến chi phí các bước tiếp theo.",
       clinicEdge:
-        "Đăng Khoa tại Tây Ninh áp dụng hồ sơ số, nhắc lịch tái khám và tư vấn miễn phí không ép buộc điều trị. Đội ngũ bác sĩ Răng Hàm Mặt phối hợp nội bộ khi phát hiện bệnh phức tạp. Không gian vô trùng và thiết bị chẩn đoán hiện đại hỗ trợ phát hiện sớm.",
+        "DR. Khoa tại Tây Ninh áp dụng hồ sơ số, nhắc lịch tái khám và tư vấn miễn phí không ép buộc điều trị. Đội ngũ bác sĩ Răng Hàm Mặt phối hợp nội bộ khi phát hiện bệnh phức tạp. Không gian vô trùng và thiết bị chẩn đoán hiện đại hỗ trợ phát hiện sớm.",
       benefits: [
         "Phát hiện sâu răng và viêm nướu trước khi lan rộng",
         "Giảm chi phí so với điều trị khẩn cấp muộn",
@@ -92,7 +92,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       aftercare:
         "Áp dụng kế hoạch chăm sóc đã thống nhất: chải đúng kỹ thuật, dùng nước súc miệng theo chỉ định (nếu có) và hạn chế thực phẩm dính, axit. Ghi nhật ký triệu chứng 1–2 tuần để đánh giá hiệu quả. Liên hệ phòng khám nếu triệu chứng không cải thiện.",
       pricing:
-        "Nhiều buổi tư vấn được miễn phí khi đi kèm khám hoặc điều trị tại Đăng Khoa. Tư vấn chuyên sâu (ăn kiêng, phục hình) có thể tính phí riêng theo thời lượng. Bảng giá công khai trước khi bắt đầu.",
+        "Nhiều buổi tư vấn được miễn phí khi đi kèm khám hoặc điều trị tại DR. Khoa. Tư vấn chuyên sâu (ăn kiêng, phục hình) có thể tính phí riêng theo thời lượng. Bảng giá công khai trước khi bắt đầu.",
       clinicEdge:
         "Đội ngũ giải thích bằng tiếng Việt dễ hiểu, không dùng thuật ngữ gây hiểu nhầm. Tư vấn cá nhân hóa theo nghề nghiệp và thói quen sinh hoạt tại Tây Ninh. Liên kết nội bộ với chỉnh nha, implant khi cần chuyển tiếp.",
       benefits: [
@@ -114,7 +114,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
         { title: "Tài liệu & theo dõi", desc: "Gửi hướng dẫn viết tay hoặc số; hẹn kiểm tra tiến triển." },
       ],
       faq: [
-        { q: "Tư vấn có mất phí không?", a: "Thường miễn phí khi kèm khám tại Đăng Khoa; buổi chuyên sâu dài có thể báo phí trước." },
+        { q: "Tư vấn có mất phí không?", a: "Thường miễn phí khi kèm khám tại DR. Khoa; buổi chuyên sâu dài có thể báo phí trước." },
         { q: "Tư vấn có thay khám bác sĩ?", a: "Không; đây là bổ trợ giáo dục sức khỏe, không thay thế chẩn đoán lâm sàng." },
         { q: "Trẻ em có cần tư vấn riêng?", a: "Có; nội dung và cách truyền đạt được điều chỉnh theo độ tuổi và mức hợp tác." },
         { q: "Có tư vấn dinh dưỡng cho răng?", a: "Bác sĩ hướng dẫn thực phẩm tốt/xấu cho men răng và nướu; không thay chuyên gia dinh dưỡng y tế phức tạp." },
@@ -145,9 +145,9 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       aftercare:
         "24 giờ đầu hạn chế cà phê, thuốc lá và đồ nhuộm mạnh. Chải răng mềm, dùng chỉ nha khoa hàng ngày. Liên hệ phòng khám nếu đau tăng, sưng lan hoặc chảy máu kéo dài quá 3 ngày.",
       pricing:
-        "Phụ thuộc mức độ vôi, số răng và có kèm điều trị nha chu nhẹ. Đăng Khoa báo giá trước khi làm; có thể gói kèm khám định kỳ.",
+        "Phụ thuộc mức độ vôi, số răng và có kèm điều trị nha chu nhẹ. DR. Khoa báo giá trước khi làm; có thể gói kèm khám định kỳ.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh dùng máy cạy vôi hiện đại, quy trình vô trùng và nhắc lịch tái khám qua hồ sơ số — giảm ê, thời gian ngồi ghế ngắn hơn.",
+        "Nha Khoa DR. Khoa Tây Ninh dùng máy cạy vôi hiện đại, quy trình vô trùng và nhắc lịch tái khám qua hồ sơ số — giảm ê, thời gian ngồi ghế ngắn hơn.",
       benefits: [
         "Giảm viêm nướu và chảy máu khi vệ sinh",
         "Hạn chế hôi miệng do vi khuẩn tích tụ",
@@ -199,7 +199,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Thường kèm gói cạo vôi hoặc phí riêng thấp khi làm độc lập. Báo giá rõ tại phòng khám trước khi bắt đầu.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh kết hợp đánh bóng và fluor cá nhân hóa theo nguy cơ sâu răng từng khách hàng.",
+        "Nha Khoa DR. Khoa Tây Ninh kết hợp đánh bóng và fluor cá nhân hóa theo nguy cơ sâu răng từng khách hàng.",
       benefits: [
         "Bề mặt mịn, giảm bám mảng và vôi",
         "Cảm giác sạch, thơm miệng hơn",
@@ -251,7 +251,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Tùy mức độ viêm, có kèm cạo vôi sâu hay thuốc tại chỗ. Báo giá sau khám; không phát sinh ngoài phác đồ đã thống nhất.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh theo dõi chỉ số nướu, giáo dục vệ sinh tận tình và phối hợp nội nha khi viêm liên quan tủy.",
+        "Nha Khoa DR. Khoa Tây Ninh theo dõi chỉ số nướu, giáo dục vệ sinh tận tình và phối hợp nội nha khi viêm liên quan tủy.",
       benefits: [
         "Giảm chảy máu và sưng nướu",
         "Ngăn tiến triển sang bệnh nha chu",
@@ -301,9 +301,9 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       aftercare:
         "Súc miệng theo đơn, chải răng mềm và tăm interdental đúng hướng dẫn. Không hút thuốc trong điều trị. Tái khám đúng hẹn để đo lại túi nha chu.",
       pricing:
-        "Theo số răng/vùng hàm, độ sâu túi và có phẫu thuật hay không. Báo giá từng giai đoạn minh bạch tại Đăng Khoa.",
+        "Theo số răng/vùng hàm, độ sâu túi và có phẫu thuật hay không. Báo giá từng giai đoạn minh bạch tại DR. Khoa.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh có lộ trình nha chu từng bước, chụp phim theo dõi và liên kết phẫu thuật nha chu khi cần.",
+        "Nha Khoa DR. Khoa Tây Ninh có lộ trình nha chu từng bước, chụp phim theo dõi và liên kết phẫu thuật nha chu khi cần.",
       benefits: [
         "Ngăn tiêu xương và lung lay răng",
         "Giảm mủ, hôi miệng và viêm tái phát",
@@ -355,7 +355,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo số răng, mặt trám và loại composite. Báo giá từng răng trước khi làm; bảo hành theo chính sách phòng khám.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh dùng composite chính hãng, tạo hình tự nhiên và kiểm tra khớp cắn kỹ trước khi hoàn tất.",
+        "Nha Khoa DR. Khoa Tây Ninh dùng composite chính hãng, tạo hình tự nhiên và kiểm tra khớp cắn kỹ trước khi hoàn tất.",
       benefits: [
         "Phục hồi thẩm mỹ và chức năng nhai",
         "Ít mài răng so với bọc sứ",
@@ -407,7 +407,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo số răng và phương pháp (bôi, sealant, trám). Báo giá sau khám nguyên nhân.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh chẩn đoán phân biệt ê do men hay tủy, tránh bỏ sót viêm tủy.",
+        "Nha Khoa DR. Khoa Tây Ninh chẩn đoán phân biệt ê do men hay tủy, tránh bỏ sót viêm tủy.",
       benefits: [
         "Giảm ê khi ăn uống và vệ sinh",
         "Bảo vệ men và cổ răng lộ",
@@ -461,7 +461,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo số ống tủy (răng cửa, hàm nhỏ, hàm lớn) và có tái điều trị hay không. Báo giá sau chụp phim và khám.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh có máy nội nha, chụp phim số và phối hợp bọc sứ nội bộ sau chữa tủy.",
+        "Nha Khoa DR. Khoa Tây Ninh có máy nội nha, chụp phim số và phối hợp bọc sứ nội bộ sau chữa tủy.",
       benefits: [
         "Giữ răng thật thay vì nhổ",
         "Giải quyết nhiễm trùng và đau",
@@ -513,7 +513,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo số răng và phương pháp (pulpotomy/pulpectomy). Báo giá rõ cho phụ huynh trước điều trị.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh có khu nhi thân thiện, bác sĩ kiên nhẫn và phối hợp chỉnh nha khi mất răng sữa sớm.",
+        "Nha Khoa DR. Khoa Tây Ninh có khu nhi thân thiện, bác sĩ kiên nhẫn và phối hợp chỉnh nha khi mất răng sữa sớm.",
       benefits: [
         "Giữ răng sữa và chỗ mọc răng vĩnh viễn",
         "Giảm đau, nhiễm trùng cho trẻ",
@@ -565,7 +565,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Cao hơn chữa tủy mới do thời gian và độ khó; báo giá sau khám và phim.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh có kinh nghiệm retreat, thiết bị length và phối hợp phẫu thuật chóp khi cần.",
+        "Nha Khoa DR. Khoa Tây Ninh có kinh nghiệm retreat, thiết bị length và phối hợp phẫu thuật chóp khi cần.",
       benefits: [
         "Cơ hội giữ răng đã điều trị thất bại",
         "Giải quyết nhiễm trùng tái phát",
@@ -617,7 +617,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Phí cấp cứu + điều trị gốc; báo giá sau khám. Kháng sinh theo đơn, không tự mua lạm dụng.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh tiếp nhận ca đau cấp, dẫn lưu và phối hợp nội nha/nhổ răng trong ngày khi có thể.",
+        "Nha Khoa DR. Khoa Tây Ninh tiếp nhận ca đau cấp, dẫn lưu và phối hợp nội nha/nhổ răng trong ngày khi có thể.",
       benefits: [
         "Giảm đau và nguy cơ lan nhiễm",
         "Xử lý đúng nguyên nhân tủy/nhổ",
@@ -670,7 +670,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo độ khó và có spacer hay không. Báo giá cho phụ huynh trước nhổ.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh nhổ răng sữa nhẹ nhàng, tư vấn spacer và theo dõi răng vĩnh viễn.",
+        "Nha Khoa DR. Khoa Tây Ninh nhổ răng sữa nhẹ nhàng, tư vấn spacer và theo dõi răng vĩnh viễn.",
       benefits: [
         "Giải quyết nhiễm trùng, đau cho trẻ",
         "Chuẩn bị mọc răng vĩnh viễn đúng hướng",
@@ -722,7 +722,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo độ khó nhổ và có tiểu phẫu hay không. Báo giá trước; phục hình tính riêng.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh nhổ an toàn, ít sang chấn và tư vấn implant/cầu ngay sau nhổ.",
+        "Nha Khoa DR. Khoa Tây Ninh nhổ an toàn, ít sang chấn và tư vấn implant/cầu ngay sau nhổ.",
       benefits: [
         "Loại bỏ nguồn nhiễm trùng",
         "Giảm đau dai dẳng",
@@ -774,7 +774,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo góc mọc, số răng và có mê hay không. Báo giá sau phim; phí tiểu phẫu cao hơn nhổ đơn giản.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh chụp phim đánh giá thần kinh, nhổ/tiểu phẫu răng khôn và theo dõi sau mổ.",
+        "Nha Khoa DR. Khoa Tây Ninh chụp phim đánh giá thần kinh, nhổ/tiểu phẫu răng khôn và theo dõi sau mổ.",
       benefits: [
         "Giảm đau viêm tái phát",
         "Bảo vệ răng kế cận",
@@ -826,7 +826,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Cao hơn nhổ khôn thường; phụ thuộc CT, mê và số răng. Báo giá sau phim và khám.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh tiểu phẫu răng khôn lệch có phim CT, khâu kỹ và tái khám sát.",
+        "Nha Khoa DR. Khoa Tây Ninh tiểu phẫu răng khôn lệch có phim CT, khâu kỹ và tái khám sát.",
       benefits: [
         "Xử lý răng khôn phức tạp an toàn",
         "Giảm nguy cơ tiêu răng số 7",
@@ -878,7 +878,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Thấp hơn tiểu phẫu khôn; theo độ khó tiếp cận chân. Báo sau phim.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh xử lý sót chân sau nhổ, giảm tái phát nhiễm trùng.",
+        "Nha Khoa DR. Khoa Tây Ninh xử lý sót chân sau nhổ, giảm tái phát nhiễm trùng.",
       benefits: [
         "Loại bỏ ổ nhiễm từ chân sót",
         "Giảm đau, áp xe tái phát",
@@ -932,7 +932,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo phương pháp (phòng khám/nhà/kết hợp). Báo giá và số tone sáng kỳ vọng trước khi làm.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh tẩy trắng có kiểm soát, chụp màu và xử lý ê sau tẩy.",
+        "Nha Khoa DR. Khoa Tây Ninh tẩy trắng có kiểm soát, chụp màu và xử lý ê sau tẩy.",
       benefits: [
         "Nụ cười sáng, tươi hơn",
         "Thủ thuật nhanh, không mài răng",
@@ -984,7 +984,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo số răng và loại sứ (E.max, zirconia veneer). Báo giá từng răng và lab.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh thiết kế veneer digital, sứ chính hãng và thử màu kỹ.",
+        "Nha Khoa DR. Khoa Tây Ninh thiết kế veneer digital, sứ chính hãng và thử màu kỹ.",
       benefits: [
         "Thẩm mỹ tự nhiên, ít mài răng",
         "Chỉnh hình và màu cùng lúc",
@@ -1036,7 +1036,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo loại sứ và số răng. Báo giá E.max/zirconia/full contour trước.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh sứ chính hãng, lab uy tín và chỉnh khớp cắn tỉ mỉ.",
+        "Nha Khoa DR. Khoa Tây Ninh sứ chính hãng, lab uy tín và chỉnh khớp cắn tỉ mỉ.",
       benefits: [
         "Phục hồi thẩm mỹ và độ bền",
         "Che răng yếu sau tủy",
@@ -1088,7 +1088,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Gói tổng theo số răng và dịch vụ kèm theo. Báo giá sau mock-up và thống nhất phác đồ.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh smile design có mock-up, scan và phối hợp chỉnh nha–nha chu.",
+        "Nha Khoa DR. Khoa Tây Ninh smile design có mock-up, scan và phối hợp chỉnh nha–nha chu.",
       benefits: [
         "Kết quả dự đoán trước khi làm",
         "Hài hòa khuôn mặt và nụ cười",
@@ -1140,7 +1140,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo số răng và kỹ thuật (bonding vs sứ). Báo sau khám và mock-up.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh chỉnh hình thẩm mỹ có scan, thử màu và phối hợp chỉnh nha khi cần.",
+        "Nha Khoa DR. Khoa Tây Ninh chỉnh hình thẩm mỹ có scan, thử màu và phối hợp chỉnh nha khi cần.",
       benefits: [
         "Cải thiện đường cười nhanh",
         "Giải pháp lệch nhẹ không niềng dài",
@@ -1193,7 +1193,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo số nhịp và loại sứ trụ. Báo giá trụ + pontic riêng.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh làm cầu sứ chính hãng, hướng dẫn vệ sinh dưới cầu.",
+        "Nha Khoa DR. Khoa Tây Ninh làm cầu sứ chính hãng, hướng dẫn vệ sinh dưới cầu.",
       benefits: [
         "Phục hình cố định không tháo",
         "Thẩm mỹ sứ tự nhiên",
@@ -1245,7 +1245,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo loại hàm (nhựa, khung, từng hàm). Báo giá sau khám và số răng mất.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh hàm tháo lắp chỉnh khớp cắn kỹ, tái chỉnh miễn phí giai đoạn đầu.",
+        "Nha Khoa DR. Khoa Tây Ninh hàm tháo lắp chỉnh khớp cắn kỹ, tái chỉnh miễn phí giai đoạn đầu.",
       benefits: [
         "Phục hình nhanh, chi phí hợp lý",
         "Tháo vệ sinh dễ",
@@ -1297,7 +1297,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Cao hơn hàm nhựa; theo số răng giả và kim loại. Báo sau khảo sát.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh hàm khung thiết kế móc kín, ít lộ và chỉnh khớp cắn chuẩn.",
+        "Nha Khoa DR. Khoa Tây Ninh hàm khung thiết kế móc kín, ít lộ và chỉnh khớp cắn chuẩn.",
       benefits: [
         "Bền, ổn định hơn hàm nhựa",
         "Ăn nhai tốt nhờ răng thật",
@@ -1349,7 +1349,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo số răng giả và vật liệu. Rẻ hơn khung kim loại.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh răng giả bán phần chỉnh kỹ, tái khám chỉnh miễn phí giai đoạn đầu.",
+        "Nha Khoa DR. Khoa Tây Ninh răng giả bán phần chỉnh kỹ, tái khám chỉnh miễn phí giai đoạn đầu.",
       benefits: [
         "Che khoảng mất nhanh",
         "Chi phí phù hợp",
@@ -1401,7 +1401,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo từng hàm, hàm ngay, implant overdenture (riêng). Báo sau khám.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh toàn hàm chỉnh khớp cắn, tư vấn implant hỗ trợ khi cần.",
+        "Nha Khoa DR. Khoa Tây Ninh toàn hàm chỉnh khớp cắn, tư vấn implant hỗ trợ khi cần.",
       benefits: [
         "Phục hình khi mất hết răng",
         "Cải thiện ăn nhai, thẩm mỹ",
@@ -1455,7 +1455,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Trụ + abutment + crown; ghép xương tính riêng. Báo sau CT.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh implant chính hãng, CT lập kế hoạch và crown sứ nội bộ.",
+        "Nha Khoa DR. Khoa Tây Ninh implant chính hãng, CT lập kế hoạch và crown sứ nội bộ.",
       benefits: [
         "Không mài răng kề",
         "Ăn nhai ổn định, lâu dài",
@@ -1507,7 +1507,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo số implant/hàm và loại hàm (acrylic/zirconia). Báo sau CT toàn diện.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh lập kế hoạch All-on, lab phối hợp và theo dõi screw-retained.",
+        "Nha Khoa DR. Khoa Tây Ninh lập kế hoạch All-on, lab phối hợp và theo dõi screw-retained.",
       benefits: [
         "Răng cố định toàn hàm",
         "Ăn nhai tốt hơn hàm tháo",
@@ -1559,7 +1559,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Cao hơn cấy trì hoãn; gồm nhổ, trụ, tạm. Báo sau CT.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh immediate implant có CT, chọn ca và crown tạm thẩm mỹ.",
+        "Nha Khoa DR. Khoa Tây Ninh immediate implant có CT, chọn ca và crown tạm thẩm mỹ.",
       benefits: [
         "Rút ngắn thời gian mất răng",
         "Giữ xương ổ nhờ implant",
@@ -1611,7 +1611,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo vật liệu, vùng ghép và có nâng xoang. Báo sau CT.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh ghép xương có CT, vật liệu rõ nguồn và lộ trình implant sau ghép.",
+        "Nha Khoa DR. Khoa Tây Ninh ghép xương có CT, vật liệu rõ nguồn và lộ trình implant sau ghép.",
       benefits: [
         "Tạo điều kiện cấy implant an toàn",
         "Khôi phục thể tích xương mất",
@@ -1663,7 +1663,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo kỹ thuật (trong/ngoài xoang) và vật liệu. Báo sau CT.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh nâng xoang có CT, phối hợp implant sau khi xương ổn.",
+        "Nha Khoa DR. Khoa Tây Ninh nâng xoang có CT, phối hợp implant sau khi xương ổn.",
       benefits: [
         "Cho phép implant răng sau hàm trên",
         "Tăng chiều cao xương an toàn",
@@ -1716,7 +1716,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo độ phức tạp, một hay hai hàm. Trả góp theo chính sách phòng khám.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh chỉnh nha mắc cài kim loại, theo dõi lực và vệ sinh bracket.",
+        "Nha Khoa DR. Khoa Tây Ninh chỉnh nha mắc cài kim loại, theo dõi lực và vệ sinh bracket.",
       benefits: [
         "Xử lý lệch khớp phức tạp",
         "Chi phí hợp lý hơn sứ",
@@ -1768,7 +1768,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Cao hơn kim loại một mức; báo sau khám.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh mắc cài sứ chính hãng, tư vấn chăm sóc tránh ố bracket.",
+        "Nha Khoa DR. Khoa Tây Ninh mắc cài sứ chính hãng, tư vấn chăm sóc tránh ố bracket.",
       benefits: [
         "Thẩm mỹ tốt hơn kim loại",
         "Hiệu quả chỉnh nha mạnh",
@@ -1820,7 +1820,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Cao hơn kim loại thường; báo theo hệ Damon/Q etc. phòng khám dùng.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh niềng tự buộc hệ chính hãng, giảm ê và tối ưu lịch tái khám.",
+        "Nha Khoa DR. Khoa Tây Ninh niềng tự buộc hệ chính hãng, giảm ê và tối ưu lịch tái khám.",
       benefits: [
         "Giảm ma sát, có thể nhanh hơn",
         "Ê nhẹ hơn một số loại",
@@ -1872,7 +1872,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo số khay và độ phức tạp (Invisalign, local aligner). Báo sau scan.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh aligner scan 3D, theo dõi tiến độ và attach chuyên nghiệp.",
+        "Nha Khoa DR. Khoa Tây Ninh aligner scan 3D, theo dõi tiến độ và attach chuyên nghiệp.",
       benefits: [
         "Gần như invisible",
         "Tháo khi ăn, vệ sinh dễ",
@@ -1924,7 +1924,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo phương pháp và có phẫu thuật không. Báo sau phim phân tích.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh chỉnh khớp cắn có phim ceph, phối hợp phẫu thuật hàm khi chỉ định.",
+        "Nha Khoa DR. Khoa Tây Ninh chỉnh khớp cắn có phim ceph, phối hợp phẫu thuật hàm khi chỉ định.",
       benefits: [
         "Ăn nhai cân bằng hơn",
         "Giảm mòn, ê khớp liên quan",
@@ -1978,7 +1978,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Gói khám nhi; dịch vụ kèm báo riêng. Nhiều buổi tư vấn miễn phí kèm khám.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh khu nhi thân thiện, bác sĩ kiên nhẫn và nhắc lịch cho phụ huynh.",
+        "Nha Khoa DR. Khoa Tây Ninh khu nhi thân thiện, bác sĩ kiên nhẫn và nhắc lịch cho phụ huynh.",
       benefits: [
         "Phát hiện sâu sớm",
         "Xây dựng thói quen lành mạnh",
@@ -2030,7 +2030,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo số răng và vật liệu. Báo cho phụ huynh trước.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh trám răng sữa nhẹ nhàng, ưu tiên giữ răng đến khi rụng tự nhiên.",
+        "Nha Khoa DR. Khoa Tây Ninh trám răng sữa nhẹ nhàng, ưu tiên giữ răng đến khi rụng tự nhiên.",
       benefits: [
         "Giữ răng sữa và chỗ mọc",
         "Ngăn sâu lan đến tủy",
@@ -2082,7 +2082,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo độ khó; spacer tính riêng.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh nhổ răng sữa nhi, spacer và tư vấn mọc răng vĩnh viễn.",
+        "Nha Khoa DR. Khoa Tây Ninh nhổ răng sữa nhi, spacer và tư vấn mọc răng vĩnh viễn.",
       benefits: [
         "Giải quyết đau, nhiễm",
         "Chuẩn bị chỉnh nha/spacer",
@@ -2134,7 +2134,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo số răng và độ sâu (trám/tủy/crown). Báo phác đồ tổng.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh điều trị sâu trẻ em toàn diện, phòng ngừa và giáo dục phụ huynh.",
+        "Nha Khoa DR. Khoa Tây Ninh điều trị sâu trẻ em toàn diện, phòng ngừa và giáo dục phụ huynh.",
       benefits: [
         "Giải quyết sâu toàn miệng",
         "Giữ răng sữa lâu nhất có thể",
@@ -2186,7 +2186,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Phí thấp; gói kèm khám nhi. Báo trước.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh bôi fluor định kỳ, theo dõi nguy cơ sâu từng trẻ.",
+        "Nha Khoa DR. Khoa Tây Ninh bôi fluor định kỳ, theo dõi nguy cơ sâu từng trẻ.",
       benefits: [
         "Giảm nguy cơ sâu mới",
         "Tăng cứng men",
@@ -2238,7 +2238,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Thường miễn phí kèm khám nhi.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh tư vấn chăm sóc trẻ tận tình, tài liệu tiếng Việt dễ hiểu.",
+        "Nha Khoa DR. Khoa Tây Ninh tư vấn chăm sóc trẻ tận tình, tài liệu tiếng Việt dễ hiểu.",
       benefits: [
         "Giảm sâu tái phát",
         "Phụ huynh tự tin chăm con",
@@ -2291,7 +2291,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo phương pháp (laser vs sứ vs phẫu thuật). Báo sau khám.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh phân tích cười hở lợi, laser và phối hợp thẩm mỹ sứ.",
+        "Nha Khoa DR. Khoa Tây Ninh phân tích cười hở lợi, laser và phối hợp thẩm mỹ sứ.",
       benefits: [
         "Đường cười cân đối hơn",
         "Tăng tự tin giao tiếp",
@@ -2343,7 +2343,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo máng, số buổi tái khám. Báo sau khám CMD.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh điều trị CMD có máng custom và phối hợp chỉnh khớp cắn.",
+        "Nha Khoa DR. Khoa Tây Ninh điều trị CMD có máng custom và phối hợp chỉnh khớp cắn.",
       benefits: [
         "Giảm đau khớp, nghiến",
         "Cải thiện há miệng",
@@ -2395,7 +2395,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo điều trị nền (cạo vôi, nha chu). Báo sau khám.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh điều trị hôi miệng tận gốc, không chỉ che mùi.",
+        "Nha Khoa DR. Khoa Tây Ninh điều trị hôi miệng tận gốc, không chỉ che mùi.",
       benefits: [
         "Giảm mùi bền vững",
         "Cải thiện sức khỏe nướu",
@@ -2447,7 +2447,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo vùng ghép, vật liệu. Báo sau CT.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh điều trị tiêu xương có CT, ghép và lộ trình implant rõ.",
+        "Nha Khoa DR. Khoa Tây Ninh điều trị tiêu xương có CT, ghép và lộ trình implant rõ.",
       benefits: [
         "Ngăn tiêu xương sau nhổ",
         "Tạo điều kiện implant",
@@ -2499,7 +2499,7 @@ export const ALL_SERVICE_FACTS: FactsEntry[] = [
       pricing:
         "Theo vùng, có ghép hay không. Báo sau khám và phim.",
       clinicEdge:
-        "Nha Khoa Đăng Khoa Tây Ninh phẫu thuật nha chu sau điều trị nền, theo dõi duy trì chặt.",
+        "Nha Khoa DR. Khoa Tây Ninh phẫu thuật nha chu sau điều trị nền, theo dõi duy trì chặt.",
       benefits: [
         "Kiểm soát bệnh nha chu nặng",
         "Giảm túi, mủ",

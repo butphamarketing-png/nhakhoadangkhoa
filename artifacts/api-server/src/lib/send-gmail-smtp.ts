@@ -63,7 +63,7 @@ export async function sendGmailSmtp(input: SendGmailInput): Promise<void> {
 
   const boundary = `dk_${Date.now().toString(16)}`;
   const payload = [
-    `From: "Nha khoa Dang Khoa" <${user}>`,
+    `From: "Nha khoa DR. Khoa" <${user}>`,
     `To: ${to}`,
     `Subject: ${encodeSubject(input.subject)}`,
     "MIME-Version: 1.0",

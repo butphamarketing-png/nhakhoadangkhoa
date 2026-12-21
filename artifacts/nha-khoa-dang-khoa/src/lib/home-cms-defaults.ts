@@ -83,7 +83,7 @@ export type HomeCmsData = {
 const DEFAULT_ABOUT_SECTION: AboutSectionCms = {
   eyebrow: "Giới thiệu",
   titleLine1: "VỀ NHA KHOA",
-  titleHighlight: "ĐĂNG KHOA",
+  titleHighlight: "DR. KHOA",
   body: "Hệ thống nha khoa uy tín tại Tây Ninh — đội ngũ bác sĩ chuyên môn cao, trang thiết bị hiện đại và quy trình chuẩn y khoa quốc tế.",
   tags: ["ISO vô trùng", "Vật liệu chính hãng", "Bảo hành dài hạn"],
   ctaLabel: "TÌM HIỂU THÊM",
@@ -93,7 +93,7 @@ const DEFAULT_ABOUT_SECTION: AboutSectionCms = {
 const DEFAULT_WHY_CHOOSE_SECTION: WhyChooseSectionCms = {
   eyebrow: "Lý do chọn chúng tôi",
   titleLine1: "TẠI SAO CHỌN",
-  titleLine2: "NHA KHOA ĐĂNG KHOA?",
+  titleLine2: "NHA KHOA DR. KHOA?",
   items: [
     { icon: "Award", label: "Uy tín hàng đầu" },
     { icon: "Stethoscope", label: "Bác sĩ giỏi" },

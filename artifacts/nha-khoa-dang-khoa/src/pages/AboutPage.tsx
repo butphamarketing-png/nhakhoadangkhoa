@@ -16,7 +16,7 @@ const fadeUp = {
 };
 
 const TIMELINE = [
-  { year: "2010", title: "Thành lập", desc: "Nha Khoa Đăng Khoa được thành lập tại Tây Ninh với sứ mệnh mang dịch vụ nha khoa cao cấp đến người dân." },
+  { year: "2010", title: "Thành lập", desc: "Nha Khoa DR. Khoa được thành lập tại Tây Ninh với sứ mệnh mang dịch vụ nha khoa cao cấp đến người dân." },
   { year: "2014", title: "Mở rộng cơ sở", desc: "Đầu tư trang thiết bị hiện đại, mở rộng diện tích phòng khám lên 500m²." },
   { year: "2017", title: "Công nghệ CAD/CAM", desc: "Đầu tư hệ thống CAD/CAM, là đơn vị tiên phong ứng dụng công nghệ này tại Tây Ninh." },
   { year: "2020", title: "10.000 khách hàng", desc: "Cột mốc 10.000 khách hàng được điều trị thành công, củng cố vị thế số 1 tỉnh." },
@@ -47,7 +47,7 @@ export default function AboutPage() {
           <>
             Hệ Thống Nha Khoa
             <br />
-            <span className="text-[#C89B3C]">Đăng Khoa</span>
+            <span className="text-[#C89B3C]">DR. Khoa</span>
           </>
         }
         subtitle={BRAND.slogan}
@@ -56,7 +56,7 @@ export default function AboutPage() {
       <section className="section-padding section-cream border-b border-[#C89B3C]/10">
         <div className="container-custom">
           <motion.div {...fadeUp} className="text-center mb-10">
-            <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0D1B2A] mb-2">Khám phá Nha Khoa Đăng Khoa</h2>
+            <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0D1B2A] mb-2">Khám phá Nha Khoa DR. Khoa</h2>
             <p className="text-[#0D1B2A]/60 max-w-2xl mx-auto">Đội ngũ, cơ sở vật chất và quy trình chuẩn quốc tế</p>
           </motion.div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -96,7 +96,7 @@ export default function AboutPage() {
               <div className="text-[#C89B3C] font-semibold text-sm uppercase tracking-widest mb-3">Câu chuyện thương hiệu</div>
               <h2 className="text-3xl font-extrabold text-[#0D1B2A] mb-5">Hành trình 14 năm vì nụ cười của bạn</h2>
               <p className="text-gray-600 leading-relaxed mb-4">
-                Được thành lập năm 2010 bởi đội ngũ bác sĩ tâm huyết, Nha Khoa Đăng Khoa khởi đầu với
+                Được thành lập năm 2010 bởi đội ngũ bác sĩ tâm huyết, Nha Khoa DR. Khoa khởi đầu với
                 khát vọng mang dịch vụ nha khoa đẳng cấp quốc tế đến với người dân Tây Ninh.
               </p>
               <p className="text-gray-600 leading-relaxed mb-6">
@@ -123,7 +123,7 @@ export default function AboutPage() {
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
             >
-              <img src={IMAGES.coverClinic} alt="Nha Khoa Đăng Khoa - BS. Phạm Trần Tuyết Sương" className="w-full rounded-3xl shadow-2xl" />
+              <img src={IMAGES.coverClinic} alt="Nha Khoa DR. Khoa - BS. Phạm Trần Tuyết Sương" className="w-full rounded-3xl shadow-2xl" />
             </motion.div>
           </div>
         </div>

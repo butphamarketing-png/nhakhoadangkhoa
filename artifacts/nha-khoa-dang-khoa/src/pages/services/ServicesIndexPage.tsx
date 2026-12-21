@@ -16,7 +16,7 @@ export default function ServicesIndexPage() {
     <div>
       <ServiceSeoHead
         title="Dịch vụ nha khoa"
-        description="Chăm sóc, điều trị và thẩm mỹ nha khoa toàn diện tại Nha Khoa Đăng Khoa, Tây Ninh."
+        description="Chăm sóc, điều trị và thẩm mỹ nha khoa toàn diện tại Nha Khoa DR. Khoa, Tây Ninh."
         canonicalPath="/dich-vu"
         breadcrumbs={breadcrumbs}
       />
@@ -26,7 +26,7 @@ export default function ServicesIndexPage() {
         breadcrumb="Dịch vụ nha khoa"
         title={
           <>
-            DỊCH VỤ <span className="text-[#C89B3C]">NHA KHOA ĐĂNG KHOA</span>
+            DỊCH VỤ <span className="text-[#C89B3C]">NHA KHOA DR. KHOA</span>
           </>
         }
         subtitle="10 nhóm dịch vụ — bấm vào danh mục để xem danh sách chi tiết và bảng giá."

@@ -1,6 +1,6 @@
 import type { ServiceArticleSpec } from "./types";
 
-const SITE = "Nha Khoa Đăng Khoa";
+const SITE = "Nha Khoa DR. Khoa";
 
 export function composeArticleHtml(
   title: string,

@@ -1,7 +1,7 @@
 import { buildFullServiceArticle } from "./service-articles";
 
 function autoSeoFields(name: string, excerpt: string, categoryName: string) {
-  const site = "Nha Khoa Đăng Khoa";
+  const site = "Nha Khoa DR. Khoa";
   const trim = (t: string, max: number) => {
     const s = t.replace(/\s+/g, " ").trim();
     if (s.length <= max) return s;

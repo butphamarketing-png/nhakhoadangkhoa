@@ -263,7 +263,7 @@ router.post("/admin/services", requireAdmin, async (req, res) => {
   const slug = parsed.data.slug?.trim() || slugify(parsed.data.name);
   const excerpt =
     parsed.data.excerpt ??
-    `Dịch vụ ${parsed.data.name} — tư vấn và điều trị tại Nha Khoa Đăng Khoa, Tây Ninh.`;
+    `Dịch vụ ${parsed.data.name} — tư vấn và điều trị tại Nha Khoa DR. Khoa, Tây Ninh.`;
   const seo = autoSeoFields(parsed.data.name, excerpt, cat.name);
   const sortOrder = await nextServiceSort(parsed.data.categoryId);
 

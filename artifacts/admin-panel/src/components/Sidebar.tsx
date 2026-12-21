@@ -82,7 +82,7 @@ export default function Sidebar() {
             </svg>
           </div>
           <div>
-            <div className="font-bold text-white text-sm leading-tight">Đăng Khoa</div>
+            <div className="font-bold text-white text-sm leading-tight">DR. Khoa</div>
             <div className="text-white/40 text-xs">Quản trị website</div>
           </div>
         </div>

@@ -147,7 +147,7 @@ function ServiceEditor({
   const activeCategoryName = activeCategory?.name ?? categoryName;
 
   const autoSeo = () => {
-    const site = "Nha Khoa Đăng Khoa";
+    const site = "Nha Khoa DR. Khoa";
     const title = `${name} | ${activeCategoryName} — ${site}`;
     const desc = excerpt || `Dịch vụ ${name} tại ${site}, Tây Ninh.`;
     setSeoTitle(title);

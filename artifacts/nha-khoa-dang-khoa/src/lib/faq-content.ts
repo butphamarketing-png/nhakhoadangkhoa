@@ -7,7 +7,7 @@ export const DEFAULT_FAQ: FaqCategory[] = [
     color: "#C89B3C",
     items: [
       {
-        q: "Phòng khám Nha Khoa Đăng Khoa ở đâu?",
+        q: "Phòng khám Nha Khoa DR. Khoa ở đâu?",
         a: "Phòng khám tọa lạc tại 345-347 Điện Biên Phủ, Ninh Phước, Tây Ninh. Mở cửa từ thứ 2 đến chủ nhật.",
       },
       {

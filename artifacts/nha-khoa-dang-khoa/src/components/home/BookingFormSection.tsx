@@ -86,7 +86,7 @@ export default function BookingFormSection() {
                     <span className="text-[#C89B3C]">TỪ CHUYÊN GIA</span>
                   </h2>
                   <p className="text-white/75 text-body mb-6">
-                    Vui lòng để lại thông tin — Nha Khoa Đăng Khoa sẽ liên hệ trong thời gian sớm nhất.
+                    Vui lòng để lại thông tin — Nha Khoa DR. Khoa sẽ liên hệ trong thời gian sớm nhất.
                   </p>
                   <ul className="space-y-3 mb-8">
                     {TRUST_ITEMS.map(({ icon: Icon, text }) => (

@@ -69,7 +69,7 @@ export default function UuDaiPage() {
       <section className="section-padding section-cream section-texture">
         <div className="container-custom">
           <p className="text-center text-[#C89B3C] text-xs font-bold uppercase tracking-[0.3em] mb-2">Gallery</p>
-          <h2 className="font-display text-2xl font-bold text-[#0D1B2A] text-center mb-8">Chương trình từ Nha Khoa Đăng Khoa</h2>
+          <h2 className="font-display text-2xl font-bold text-[#0D1B2A] text-center mb-8">Chương trình từ Nha Khoa DR. Khoa</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mb-4">
             {galleryPromos.map((p, i) => (
               <motion.div

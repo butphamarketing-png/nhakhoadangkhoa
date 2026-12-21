@@ -1,8 +1,8 @@
 import { BRAND_HOURS_SUMMARY } from "./brand-hours";
 
 export const BRAND = {
-  name: "HỆ THỐNG NHA KHOA ĐĂNG KHOA",
-  shortName: "Nha Khoa Đăng Khoa",
+  name: "HỆ THỐNG NHA KHOA DR. KHOA",
+  shortName: "Nha Khoa DR. Khoa",
   slogan: "Uy tín – Chất lượng – Tận tâm",
   hotline: "08.86.86.87.86",
   hotlineRaw: "0886868786",
@@ -86,7 +86,7 @@ export const DOCTORS = [
     specialty: "Chỉnh nha, chỉnh hình răng mặt",
     education: "BSCKII Răng Hàm Mặt — ĐH Y Dược Cần Thơ",
     image: "/images/bs-pham-tran-tuyet-suong.png",
-    bio: "Bác sĩ Phạm Trần Tuyết Sương — bác sĩ chuyên sâu chỉnh nha tại Nha Khoa Đăng Khoa. Có bằng chuyên khoa cấp II Răng Hàm Mặt (Đại học Y Dược Cần Thơ) và chứng chỉ đào tạo liên tục chỉnh hình răng mặt tại Bệnh viện Răng Hàm Mặt TP.HCM.",
+    bio: "Bác sĩ Phạm Trần Tuyết Sương — bác sĩ chuyên sâu chỉnh nha tại Nha Khoa DR. Khoa. Có bằng chuyên khoa cấp II Răng Hàm Mặt (Đại học Y Dược Cần Thơ) và chứng chỉ đào tạo liên tục chỉnh hình răng mặt tại Bệnh viện Răng Hàm Mặt TP.HCM.",
   },
 ];
 
@@ -96,8 +96,8 @@ export const TESTIMONIALS = [
     name: "Nguyễn Thị Kim Hạnh",
     service: "Răng sứ thẩm mỹ",
     rating: 5,
-    text: "Bọc răng sứ tại Nha Khoa Đăng Khoa — màu răng tự nhiên, hài hòa với gương mặt. Bác sĩ tư vấn kỹ, quy trình nhẹ nhàng, tôi rất hài lòng.",
-    date: "Khách hàng Đăng Khoa",
+    text: "Bọc răng sứ tại Nha Khoa DR. Khoa — màu răng tự nhiên, hài hòa với gương mặt. Bác sĩ tư vấn kỹ, quy trình nhẹ nhàng, tôi rất hài lòng.",
+    date: "Khách hàng DR. Khoa",
   },
   {
     id: 2,
@@ -105,7 +105,7 @@ export const TESTIMONIALS = [
     service: "Implant",
     rating: 5,
     text: "Cấy ghép Implant chuẩn quy trình, ít đau hơn tôi nghĩ. Sau điều trị ăn nhai tốt, răng chắc và thẩm mỹ như mong muốn.",
-    date: "Khách hàng Đăng Khoa",
+    date: "Khách hàng DR. Khoa",
   },
   {
     id: 3,
@@ -113,23 +113,23 @@ export const TESTIMONIALS = [
     service: "Răng sứ thẩm mỹ",
     rating: 5,
     text: "Làm răng sứ thẩm mỹ xong tự tin cười hơn hẳn. Đội ngũ nhiệt tình, phòng khám sạch sẽ, chi phí minh bạch ngay từ đầu.",
-    date: "Khách hàng Đăng Khoa",
+    date: "Khách hàng DR. Khoa",
   },
   {
     id: 4,
     name: "Lê Thị Thủy",
     service: "Implant",
     rating: 5,
-    text: "Trồng Implant tại Đăng Khoa — bác sĩ theo sát từng bước, hướng dẫn chăm sóc rõ ràng. Kết quả ổn định, ăn nhai bình thường.",
-    date: "Khách hàng Đăng Khoa",
+    text: "Trồng Implant tại DR. Khoa — bác sĩ theo sát từng bước, hướng dẫn chăm sóc rõ ràng. Kết quả ổn định, ăn nhai bình thường.",
+    date: "Khách hàng DR. Khoa",
   },
   {
     id: 5,
     name: "Đàm Thị Lát",
     service: "Implant",
     rating: 5,
-    text: "Tôi chọn Implant vì muốn phục hình lâu dài. Nha Khoa Đăng Khoa làm rất cẩn thận, tôi cảm thấy an tâm suốt quá trình điều trị.",
-    date: "Khách hàng Đăng Khoa",
+    text: "Tôi chọn Implant vì muốn phục hình lâu dài. Nha Khoa DR. Khoa làm rất cẩn thận, tôi cảm thấy an tâm suốt quá trình điều trị.",
+    date: "Khách hàng DR. Khoa",
   },
   {
     id: 6,
@@ -137,7 +137,7 @@ export const TESTIMONIALS = [
     service: "Implant",
     rating: 5,
     text: "Cấy Implant nhanh gọn, hồi phục tốt. Nhân viên hỗ trợ tận tình, giải đáp mọi thắc mắc. Tôi sẽ giới thiệu người thân đến đây.",
-    date: "Khách hàng Đăng Khoa",
+    date: "Khách hàng DR. Khoa",
   },
 ];
 

@@ -19,7 +19,7 @@ function items(titles: string[], categorySlug: string): ServiceItem[] {
   return titles.map((title) => ({
     slug: slugify(title),
     title,
-    shortDesc: `Dịch vụ ${title} — tư vấn và điều trị tại Nha Khoa Đăng Khoa, Tây Ninh.`,
+    shortDesc: `Dịch vụ ${title} — tư vấn và điều trị tại Nha Khoa DR. Khoa, Tây Ninh.`,
   }));
 }
 

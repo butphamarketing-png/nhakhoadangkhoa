@@ -132,7 +132,7 @@ export default function LoadingScreen({ onComplete }: LoadingScreenProps) {
                   animation: "gold-shimmer 2.5s linear infinite",
                 }}
               >
-                NHA KHOA ĐĂNG KHOA
+                NHA KHOA DR. KHOA
               </div>
               <motion.div
                 initial={{ opacity: 0 }}

@@ -129,7 +129,7 @@ export default function DatLichPage() {
                     </div>
                   </motion.div>
                   <h2 className="text-2xl font-extrabold text-[#0D1B2A] mb-3">Đặt lịch thành công!</h2>
-                  <p className="text-gray-500 mb-2">Cảm ơn bạn đã tin tưởng Nha Khoa Đăng Khoa.</p>
+                  <p className="text-gray-500 mb-2">Cảm ơn bạn đã tin tưởng Nha Khoa DR. Khoa.</p>
                   <p className="text-sm text-gray-400 mb-8">Chúng tôi sẽ gọi xác nhận lịch hẹn trong vòng 30 phút.</p>
                   <div className="flex flex-col sm:flex-row gap-3 justify-center">
                     <a href={`tel:${BRAND.hotlineRaw}`}>

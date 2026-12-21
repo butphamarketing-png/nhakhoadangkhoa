@@ -1,6 +1,6 @@
 import type { ServiceArticleSpec, ServiceFaqRow, ServiceProcessRow } from "./types";
 
-const SITE = "Nha Khoa Đăng Khoa";
+const SITE = "Nha Khoa DR. Khoa";
 const CITY = "Tây Ninh";
 
 export type ArticleFacts = {
@@ -21,7 +21,7 @@ export type ArticleFacts = {
   aftercare: string;
   /** Yếu tố chi phí */
   pricing: string;
-  /** Điểm khác tại Đăng Khoa */
+  /** Điểm khác tại DR. Khoa */
   clinicEdge: string;
   benefits: string[];
   audienceList: string[];

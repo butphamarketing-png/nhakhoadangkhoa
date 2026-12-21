@@ -16,7 +16,7 @@ export function createMediaItem(url: string, alt = "", name = ""): MediaItem {
   return {
     id: crypto.randomUUID(),
     url,
-    alt: alt || name || "Ảnh Nha Khoa Đăng Khoa",
+    alt: alt || name || "Ảnh Nha Khoa DR. Khoa",
     name: name || url.split("/").pop() || "image",
     createdAt: new Date().toISOString(),
   };

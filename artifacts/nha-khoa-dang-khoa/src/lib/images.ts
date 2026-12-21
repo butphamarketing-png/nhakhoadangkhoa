@@ -1,4 +1,4 @@
-/** Ảnh thương hiệu Nha Khoa Đăng Khoa — /public/images */
+/** Ảnh thương hiệu Nha Khoa DR. Khoa — /public/images */
 
 const img = (name: string) => `/images/${name}`;
 

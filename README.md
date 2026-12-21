@@ -1,4 +1,4 @@
-# Nha Khoa Đăng Khoa — Website
+# Nha Khoa DR. Khoa — Website
 
 Monorepo: website công khai, admin, API (Express → Supabase PostgreSQL).
 

@@ -72,7 +72,7 @@ export function buildServiceGroups(): ServiceGroup[] {
     return {
       id: g.id,
       title: g.group,
-      intro: meta?.intro ?? `Dịch vụ ${g.group} tại Nha Khoa Đăng Khoa.`,
+      intro: meta?.intro ?? `Dịch vụ ${g.group} tại Nha Khoa DR. Khoa.`,
       image: meta?.image ?? IMAGES.coverClinic,
       href: groupHref(g.id),
       items: g.items.map((item) => ({

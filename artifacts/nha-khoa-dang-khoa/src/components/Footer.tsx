@@ -161,7 +161,7 @@ export default function Footer() {
                 style={{ border: 0 }}
                 allowFullScreen
                 loading="lazy"
-                title="Google Maps - Nha Khoa Đăng Khoa"
+                title="Google Maps - Nha Khoa DR. Khoa"
               />
             </div>
           </div>
@@ -171,7 +171,7 @@ export default function Footer() {
       <div className="border-t border-white/10 bg-[#0a1520]">
         <div className="container-custom py-5 relative flex items-center justify-center">
           <p className="text-white/45 text-sm text-center">
-            © 2026 Nha Khoa Đăng Khoa. All Rights Reserved.
+            © 2026 Nha Khoa DR. Khoa. All Rights Reserved.
           </p>
           <button
             onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}

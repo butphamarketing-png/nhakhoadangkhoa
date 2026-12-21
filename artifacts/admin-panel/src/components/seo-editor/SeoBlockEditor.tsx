@@ -53,7 +53,7 @@ type Props = {
 
 const SEO_TEMPLATE = (name: string) => `
 <h1>${name || "Tên dịch vụ"} Tại Tây Ninh Uy Tín</h1>
-<p>Mô tả ngắn 150–300 ký tự về dịch vụ, lợi ích và cam kết tại Nha Khoa Đăng Khoa.</p>
+<p>Mô tả ngắn 150–300 ký tự về dịch vụ, lợi ích và cam kết tại Nha Khoa DR. Khoa.</p>
 <h2>${name || "Dịch vụ"} là gì?</h2>
 <p>Giới thiệu dịch vụ...</p>
 <h2>Đối tượng phù hợp</h2>
@@ -64,7 +64,7 @@ const SEO_TEMPLATE = (name: string) => `
 <ol><li>Thăm khám</li><li>Điều trị</li><li>Tái khám</li></ol>
 <h2>Bảng giá tham khảo</h2>
 <p>Xem chi tiết tại <a href="/bang-gia">bảng giá</a>.</p>
-<h2>Vì sao chọn Nha Khoa Đăng Khoa</h2>
+<h2>Vì sao chọn Nha Khoa DR. Khoa</h2>
 <p>Uy tín — trang thiết bị — bác sĩ chuyên môn cao.</p>
 <h2>Câu hỏi thường gặp</h2>
 <p></p>

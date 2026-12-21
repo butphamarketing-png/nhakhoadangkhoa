@@ -53,7 +53,7 @@ export default function KienThucPage() {
             Kiến Thức <span className="text-[#C89B3C]">Nha Khoa</span>
           </>
         }
-        subtitle="Cập nhật kiến thức chuyên môn từ đội ngũ bác sĩ Nha Khoa Đăng Khoa – Tây Ninh"
+        subtitle="Cập nhật kiến thức chuyên môn từ đội ngũ bác sĩ Nha Khoa DR. Khoa – Tây Ninh"
       />
 
       <section className="section-padding section-cream section-texture border-b border-[#C89B3C]/10">

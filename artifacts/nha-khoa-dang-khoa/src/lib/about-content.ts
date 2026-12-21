@@ -26,11 +26,11 @@ export const ABOUT_SECTIONS: AboutSection[] = [
     slug: "doi-ngu-nhan-vien",
     href: "/gioi-thieu/doi-ngu-nhan-vien",
     label: "Đội ngũ nhân viên",
-    eyebrow: "NHA KHOA ĐĂNG KHOA",
+    eyebrow: "NHA KHOA DR. KHOA",
     title: "Đội Ngũ Chuyên Nghiệp",
     subtitle: "Bác sĩ có trình độ chuyên môn cao, tận tâm với từng ca điều trị",
     paragraphs: [
-      "Đội ngũ bác sĩ tại Nha Khoa Đăng Khoa là yếu tố then chốt tạo nên uy tín và chất lượng dịch vụ. Các bác sĩ được đào tạo bài bản, thường xuyên cập nhật kỹ thuật mới trong implant, chỉnh nha và thẩm mỹ nha khoa.",
+      "Đội ngũ bác sĩ tại Nha Khoa DR. Khoa là yếu tố then chốt tạo nên uy tín và chất lượng dịch vụ. Các bác sĩ được đào tạo bài bản, thường xuyên cập nhật kỹ thuật mới trong implant, chỉnh nha và thẩm mỹ nha khoa.",
       "Chúng tôi tự hào với đội ngũ bác sĩ chuyên môn cao tại Tây Ninh, luôn lắng nghe và đồng hành cùng khách hàng trong suốt quá trình điều trị.",
     ],
     highlights: [
@@ -47,11 +47,11 @@ export const ABOUT_SECTIONS: AboutSection[] = [
     slug: "phong-kham",
     href: "/gioi-thieu/phong-kham",
     label: "Phòng khám",
-    eyebrow: "NHA KHOA ĐĂNG KHOA",
+    eyebrow: "NHA KHOA DR. KHOA",
     title: "Phòng Khám",
     subtitle: "Không gian hiện đại, ấm cúng — kiểm tra và tư vấn miễn phí",
     paragraphs: [
-      "Nha Khoa Đăng Khoa được xây dựng với mục tiêu mang đến trải nghiệm nha khoa cao cấp tại Tây Ninh: phòng điều trị riêng tư, khu chờ thoải mái và quy trình tiếp đón chuyên nghiệp.",
+      "Nha Khoa DR. Khoa được xây dựng với mục tiêu mang đến trải nghiệm nha khoa cao cấp tại Tây Ninh: phòng điều trị riêng tư, khu chờ thoải mái và quy trình tiếp đón chuyên nghiệp.",
       "Chúng tôi cung cấp dịch vụ kiểm tra răng miệng và tư vấn miễn phí, đồng thời xây dựng phác đồ điều trị phù hợp ngân sách và nhu cầu của từng khách hàng.",
     ],
     highlights: [
@@ -71,7 +71,7 @@ export const ABOUT_SECTIONS: AboutSection[] = [
     title: "Vô Trùng",
     subtitle: "An toàn tuyệt đối — ưu tiên hàng đầu trong mọi ca điều trị",
     paragraphs: [
-      "Tại Nha Khoa Đăng Khoa, quy trình vô trùng được thực hiện nghiêm ngặt: khử khuẩn dụng cụ, túi bọc sterilization và kiểm soát vùng điều trị sạch.",
+      "Tại Nha Khoa DR. Khoa, quy trình vô trùng được thực hiện nghiêm ngặt: khử khuẩn dụng cụ, túi bọc sterilization và kiểm soát vùng điều trị sạch.",
       "Hệ thống vô trùng chuẩn kép giúp giảm thiểu rủi ro nhiễm trùng, đặc biệt quan trọng với implant và phẫu thuật nhổ răng khôn.",
     ],
     highlights: [
@@ -110,7 +110,7 @@ export const ABOUT_SECTIONS: AboutSection[] = [
     title: "Hiện Đại",
     subtitle: "Công nghệ hỗ trợ chẩn đoán và điều trị chính xác",
     paragraphs: [
-      "Nha Khoa Đăng Khoa đầu tư máy chụp CT Cone Beam 3D, scan trong miệng, máy cạo vôi siêu âm và hệ thống hỗ trợ implant — giúp bác sĩ lập kế hoạch điều trị an toàn, có dự báo.",
+      "Nha Khoa DR. Khoa đầu tư máy chụp CT Cone Beam 3D, scan trong miệng, máy cạo vôi siêu âm và hệ thống hỗ trợ implant — giúp bác sĩ lập kế hoạch điều trị an toàn, có dự báo.",
       "Trang thiết bị hiện đại góp phần giảm thời gian thực hiện, tăng độ chính xác và mang lại trải nghiệm nhẹ nhàng hơn cho khách hàng.",
     ],
     highlights: [

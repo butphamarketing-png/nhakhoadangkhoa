@@ -19,7 +19,7 @@ export default function FaqPage() {
             CÂU HỎI <span className="text-[#C89B3C]">THƯỜNG GẶP</span>
           </>
         }
-        subtitle="Giải đáp thắc mắc phổ biến về dịch vụ nha khoa tại Nha Khoa Đăng Khoa"
+        subtitle="Giải đáp thắc mắc phổ biến về dịch vụ nha khoa tại Nha Khoa DR. Khoa"
       />
 
       <section className="section-padding bg-white">

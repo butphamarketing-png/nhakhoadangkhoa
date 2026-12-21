@@ -223,7 +223,7 @@ export default function LienHePage() {
           style={{ border: 0 }}
           allowFullScreen
           loading="lazy"
-          title="Bản đồ Nha Khoa Đăng Khoa"
+          title="Bản đồ Nha Khoa DR. Khoa"
         />
       </section>
     </div>

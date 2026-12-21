@@ -51,7 +51,7 @@ export default function NoiNhaPage() {
           >
             <img
               src={IMAGES.congnghe.metaEndo}
-              alt="Công nghệ Meta Endo — điều trị tủy tại Nha Khoa Đăng Khoa"
+              alt="Công nghệ Meta Endo — điều trị tủy tại Nha Khoa DR. Khoa"
               className="w-full rounded-[22px] bg-white"
               loading="lazy"
             />

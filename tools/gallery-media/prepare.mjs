@@ -26,8 +26,8 @@ const hinhDirs = fs
   .sort();
 
 const VIDEO_MAP = [
-  { src: "1.mp4", out: "video-hoat-dong-1.mp4", title: "Hoạt động Nha Khoa Đăng Khoa" },
-  { src: "WTMM.mp4", out: "video-dang-khoa-wtmm.mp4", title: "Đăng Khoa WTMM" },
+  { src: "1.mp4", out: "video-hoat-dong-1.mp4", title: "Hoạt động Nha Khoa DR. Khoa" },
+  { src: "WTMM.mp4", out: "video-dang-khoa-wtmm.mp4", title: "DR. Khoa WTMM" },
   { src: "Video.mp4", out: "video-phong-kham.mp4", title: "Không gian phòng khám" },
 ];
 

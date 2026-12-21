@@ -18,7 +18,7 @@ export const MAIN_NAV: NavItem[] = [
     label: "GIỚI THIỆU",
     href: "/gioi-thieu",
     children: [
-      { label: "Về chúng tôi", href: "/gioi-thieu", description: "Tổng quan hệ thống Nha Khoa Đăng Khoa" },
+      { label: "Về chúng tôi", href: "/gioi-thieu", description: "Tổng quan hệ thống Nha Khoa DR. Khoa" },
       { label: "Đội ngũ nhân viên", href: "/gioi-thieu/doi-ngu-nhan-vien", description: "Bác sĩ và đội ngũ chuyên môn" },
       { label: "Phòng khám", href: "/gioi-thieu/phong-kham", description: "Không gian phòng khám hiện đại" },
       { label: "Hệ thống vô trùng", href: "/gioi-thieu/he-thong-vo-trung", description: "Quy trình vô trùng chuẩn kép" },
