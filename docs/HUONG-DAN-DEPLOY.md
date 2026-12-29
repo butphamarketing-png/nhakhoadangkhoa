@@ -64,9 +64,9 @@ Nếu `db:push` lỗi trên Windows, chạy SQL trong `docs/supabase-init.sql` (
 1. Deploy **API** + **Admin** (xem Phần D)
 2. Admin → **Catalog dịch vụ** → **Import mẫu** (9 danh mục + ~50 dịch vụ)
 3. Website có `VITE_API_URL` trỏ API → menu / trang `/dich-vu` tự cập nhật
-4. Sitemap: `https://<API_DOMAIN>/api/sitemap.xml` — cập nhật `robots.txt` trên website
+4. Sitemap: `https://www.hethongnhakhoadrkhoa.com/sitemap.xml` — `robots.txt` trên website đã trỏ tới URL này.
 
-Biến API (tùy chọn): `SITE_URL=https://hethongnhakhoadangkhoa.com` để URL sitemap đúng domain.
+Biến API (tùy chọn): `SITE_URL=https://www.hethongnhakhoadrkhoa.com` để URL sitemap động đúng domain.
 
 ---
 

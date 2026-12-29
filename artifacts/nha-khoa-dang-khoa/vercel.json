@@ -8,11 +8,19 @@
       "maxDuration": 30
     }
   },
+  "headers": [
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        { "key": "Content-Type", "value": "application/xml; charset=utf-8" }
+      ]
+    }
+  ],
   "rewrites": [
     { "source": "/api/(.*)", "destination": "/api" },
     { "source": "/adminbp", "destination": "/adminbp/index.html" },
     { "source": "/adminbp/", "destination": "/adminbp/index.html" },
     { "source": "/adminbp/:path*", "destination": "/adminbp/index.html" },
-    { "source": "/((?!assets/|adminbp/|api/|images/|favicon\\.svg|robots\\.txt).*)", "destination": "/index.html" }
+    { "source": "/((?!assets/|adminbp/|api/|images/|favicon\\.svg|robots\\.txt|sitemap\\.xml).*)", "destination": "/index.html" }
   ]
 }

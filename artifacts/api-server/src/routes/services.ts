@@ -89,19 +89,82 @@ router.get("/services/catalog", async (_req, res) => {
   }
 });
 
+const DEFAULT_SITE_URL = "https://www.hethongnhakhoadrkhoa.com";
+
+const FALLBACK_BLOG_SLUGS = [
+  "implant-tai-tay-ninh-uy-tin",
+  "trong-implant-tai-tay-ninh",
+  "tram-rang-tai-tay-ninh",
+  "cay-ghep-rang-implant",
+  "phuc-hinh-rang-mat-tai-tay-ninh",
+  "nieng-rang-tai-tay-ninh",
+  "boc-rang-su-tai-tay-ninh",
+  "boc-su-tai-tay-ninh",
+  "cau-rang-su",
+  "tay-trang-rang-tai-tay-ninh",
+  "nho-rang-khon-tai-tay-ninh",
+  "dieu-tri-rang-khon-tai-tay-ninh",
+  "dieu-tri-viem-nuou-tai-tay-ninh",
+  "dieu-tri-tuy-rang",
+  "benh-nha-chu-tai-tay-ninh",
+  "cao-voi-rang-tai-tay-ninh",
+  "cuoi-ho-loi",
+  "phong-kham-nha-khoa-uy-tin-tai-tay-ninh",
+];
+
+const STATIC_SITEMAP_PATHS: { path: string; changefreq: string; priority: string }[] = [
+  { path: "/", changefreq: "weekly", priority: "1.0" },
+  { path: "/gioi-thieu", changefreq: "monthly", priority: "0.8" },
+  { path: "/gioi-thieu/doi-ngu-nhan-vien", changefreq: "monthly", priority: "0.7" },
+  { path: "/gioi-thieu/phong-kham", changefreq: "monthly", priority: "0.7" },
+  { path: "/gioi-thieu/he-thong-vo-trung", changefreq: "monthly", priority: "0.7" },
+  { path: "/gioi-thieu/he-thong-labo", changefreq: "monthly", priority: "0.7" },
+  { path: "/gioi-thieu/trang-thiet-bi", changefreq: "monthly", priority: "0.7" },
+  { path: "/dich-vu", changefreq: "weekly", priority: "0.9" },
+  { path: "/bang-gia", changefreq: "monthly", priority: "0.8" },
+  { path: "/kien-thuc", changefreq: "weekly", priority: "0.8" },
+  { path: "/khach-hang", changefreq: "monthly", priority: "0.7" },
+  { path: "/hinh-anh-video", changefreq: "monthly", priority: "0.7" },
+  { path: "/lien-he", changefreq: "monthly", priority: "0.7" },
+  { path: "/faq", changefreq: "monthly", priority: "0.7" },
+  { path: "/uu-dai", changefreq: "monthly", priority: "0.7" },
+  { path: "/truoc-sau", changefreq: "monthly", priority: "0.7" },
+  { path: "/tuyen-dung", changefreq: "monthly", priority: "0.7" },
+  { path: "/dat-lich", changefreq: "monthly", priority: "0.7" },
+  { path: "/bac-si/pham-tran-tuyet-suong", changefreq: "monthly", priority: "0.7" },
+  { path: "/chinh-sach-bao-hanh", changefreq: "monthly", priority: "0.7" },
+  { path: "/chinh-sach-thanh-toan", changefreq: "monthly", priority: "0.7" },
+  { path: "/dieu-khoan", changefreq: "monthly", priority: "0.7" },
+  { path: "/bao-mat", changefreq: "monthly", priority: "0.7" },
+];
+
+function sitemapXml(urls: { loc: string; changefreq: string; priority: string }[]) {
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls
+  .map(
+    (u) => `  <url>
+    <loc>${u.loc}</loc>
+    <changefreq>${u.changefreq}</changefreq>
+    <priority>${u.priority}</priority>
+  </url>`,
+  )
+  .join("\n")}
+</urlset>`;
+}
+
 router.get("/sitemap.xml", async (_req, res) => {
+  const siteUrl = (process.env.SITE_URL ?? DEFAULT_SITE_URL).replace(/\/$/, "");
+  const urls: { loc: string; changefreq: string; priority: string }[] = STATIC_SITEMAP_PATHS.map(
+    (item) => ({
+      loc: `${siteUrl}${item.path === "/" ? "/" : item.path}`,
+      changefreq: item.changefreq,
+      priority: item.priority,
+    }),
+  );
+
   try {
-    const siteUrl = (process.env.SITE_URL ?? "https://nhakhoadangkhoa.vercel.app").replace(/\/$/, "");
     const catalog = await loadCatalog(false);
-
-    const urls: { loc: string; changefreq: string; priority: string }[] = [
-      { loc: `${siteUrl}/`, changefreq: "weekly", priority: "1.0" },
-      { loc: `${siteUrl}/dich-vu`, changefreq: "weekly", priority: "0.9" },
-      { loc: `${siteUrl}/bang-gia`, changefreq: "monthly", priority: "0.8" },
-      { loc: `${siteUrl}/kien-thuc`, changefreq: "weekly", priority: "0.8" },
-      { loc: `${siteUrl}/lien-he`, changefreq: "monthly", priority: "0.7" },
-    ];
-
     for (const cat of catalog.categories) {
       urls.push({
         loc: `${siteUrl}/dich-vu/${cat.slug}`,
@@ -116,39 +179,52 @@ router.get("/sitemap.xml", async (_req, res) => {
         });
       }
     }
+  } catch {
+    for (const cat of SERVICE_CATALOG_SEED) {
+      urls.push({
+        loc: `${siteUrl}/dich-vu/${cat.slug}`,
+        changefreq: "weekly",
+        priority: "0.85",
+      });
+      for (const svc of cat.services) {
+        urls.push({
+          loc: `${siteUrl}/dich-vu/${cat.slug}/${slugify(svc.name)}`,
+          changefreq: "monthly",
+          priority: "0.8",
+        });
+      }
+    }
+  }
 
+  try {
     const [blogRow] = await db
       .select()
       .from(siteContentTable)
       .where(eq(siteContentTable.key, "blog"))
       .limit(1);
     const posts = (blogRow?.data as { slug?: string; href?: string; status?: string }[]) ?? [];
+    let added = 0;
     for (const p of posts) {
       if (p.status === "draft") continue;
       const href = p.href ?? (p.slug ? `/kien-thuc/${p.slug}` : null);
       if (href) {
         urls.push({ loc: `${siteUrl}${href}`, changefreq: "monthly", priority: "0.7" });
+        added += 1;
       }
     }
-
-    const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls
-  .map(
-    (u) => `  <url>
-    <loc>${u.loc}</loc>
-    <changefreq>${u.changefreq}</changefreq>
-    <priority>${u.priority}</priority>
-  </url>`,
-  )
-  .join("\n")}
-</urlset>`;
-
-    res.setHeader("Content-Type", "application/xml");
-    res.send(xml);
-  } catch (e) {
-    res.status(500).json({ error: (e as Error).message });
+    if (added === 0) {
+      for (const slug of FALLBACK_BLOG_SLUGS) {
+        urls.push({ loc: `${siteUrl}/kien-thuc/${slug}`, changefreq: "monthly", priority: "0.7" });
+      }
+    }
+  } catch {
+    for (const slug of FALLBACK_BLOG_SLUGS) {
+      urls.push({ loc: `${siteUrl}/kien-thuc/${slug}`, changefreq: "monthly", priority: "0.7" });
+    }
   }
+
+  res.setHeader("Content-Type", "application/xml; charset=utf-8");
+  res.send(sitemapXml(urls));
 });
 
 // ——— Admin categories ———
