@@ -191,11 +191,15 @@ export function useSiteOverrides(): Partial<BrandInfo> {
 }
 
 export function useMediaCms(): MediaCms {
-  return useCmsData("media", {
+  const media = useCmsData("media", {
     homePromotions: HOME_PROMOTIONS,
     galleryPromotions: GALLERY_PROMOTIONS,
     galleryTestimonials: GALLERY_TESTIMONIALS,
   });
+  return {
+    ...media,
+    galleryTestimonials: GALLERY_TESTIMONIALS,
+  };
 }
 
 export { BRAND };

@@ -1,5 +1,5 @@
 /**
- * Kiến thức nha khoa — nội dung & ảnh tham chiếu từ hethongnhakhoadangkhoa.vn
+ * Kiến thức nha khoa — nội dung & ảnh tham chiếu
  * Ảnh lưu tại /public/images/blog/
  */
 

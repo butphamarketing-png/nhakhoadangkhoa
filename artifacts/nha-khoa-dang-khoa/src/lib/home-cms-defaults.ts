@@ -232,9 +232,7 @@ export function mergeHomeCms(partial: Partial<HomeCmsData> | null | undefined): 
     smileModels: mergeSmileModels(partial.smileModels),
     technologyItems: mergeTechnologyItems(partial.technologyItems),
     featuredServices: mergeFeaturedServices(partial.featuredServices),
-    testimonialTabs: partial.testimonialTabs?.length
-      ? partial.testimonialTabs
-      : DEFAULT_HOME_CMS.testimonialTabs,
+    testimonialTabs: DEFAULT_HOME_CMS.testimonialTabs,
     aboutImage: partial.aboutImage || DEFAULT_HOME_CMS.aboutImage,
     whyChooseImage: partial.whyChooseImage || DEFAULT_HOME_CMS.whyChooseImage,
     aboutSection: mergeAboutSection(partial.aboutSection),

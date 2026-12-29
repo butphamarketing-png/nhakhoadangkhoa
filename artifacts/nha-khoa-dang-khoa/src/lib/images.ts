@@ -3,7 +3,7 @@
 const img = (name: string) => `/images/${name}`;
 
 export const IMAGES = {
-  logo: img("logo-dang-khoa.jpg"),
+  logo: img("logo-dr-khoa.png"),
   /** Ảnh bác sĩ chuyên sâu chỉnh nha — BS. Phạm Trần Tuyết Sương */
   bsPhamTranTuyetSuong: img("bs-pham-tran-tuyet-suong.png"),
   /** Banner ngang 16:9 dùng cho hero và các section rộng */

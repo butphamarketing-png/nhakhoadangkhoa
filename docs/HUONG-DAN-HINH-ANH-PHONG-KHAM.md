@@ -1,4 +1,4 @@
-# Hướng dẫn chuẩn bị hình ảnh — Website Nha Khoa Đăng Khoa
+# Hướng dẫn chuẩn bị hình ảnh — Website Nha Khoa DR. Khoa
 
 Tài liệu gửi **phòng khám / designer** để chuẩn bị ảnh đúng kích thước trước khi upload lên admin.
 
@@ -12,7 +12,7 @@ Tài liệu gửi **phòng khám / designer** để chuẩn bị ảnh đúng k�
 
 | Vị trí | Kích thước khuyến nghị | Tỉ lệ | Ghi chú |
 |--------|------------------------|-------|---------|
-| **Logo website** | 400×400 px trở lên | Vuông hoặc tròn | File: `logo-dang-khoa.jpg`, nền trong hoặc trắng, dùng header + favicon tab trình duyệt |
+| **Logo website** | 400×400 px trở lên | Vuông hoặc tròn | File: `logo-dr-khoa.png`, nền trong hoặc trắng, dùng header + favicon tab trình duyệt |
 | **Favicon** | Dùng cùng file logo | 1:1 | Tự động từ logo |
 
 ---
@@ -121,7 +121,7 @@ Mỗi bác sĩ: 1 ảnh chân dung + thông tin (admin nhập text).
 
 ## Checklist gửi phòng khám
 
-- [ ] Logo `logo-dang-khoa.jpg` (vuông, nền sạch)
+- [ ] Logo `logo-dr-khoa.png` (vuông, nền sạch)
 - [ ] 3–5 banner slideshow 1920×720
 - [ ] Ảnh giới thiệu + phòng khám (16:10, 16:9)
 - [ ] Ảnh bác sĩ (3:4, từng người)
@@ -135,10 +135,10 @@ Mỗi bác sĩ: 1 ảnh chân dung + thông tin (admin nhập text).
 ## Sau khi nhận ảnh
 
 1. Gửi file qua Google Drive / Zalo (giữ tên file rõ ràng).
-2. Admin upload tại: **https://hethongnhakhoadangkhoa.vn/adminbp**
+2. Admin upload tại: **https://hethongnhakhoadrkhoa.com/adminbp**
 3. **Trang chủ** → từng tab (Slideshow, Giới thiệu, Bác sĩ…) → **Tải từ máy** hoặc **Thư viện**
 4. Bấm **Lưu** sau mỗi mục.
 
 ---
 
-*Cập nhật theo website Nha Khoa Đăng Khoa — CMS admin `/adminbp`.*
+*Cập nhật theo website Nha Khoa DR. Khoa — CMS admin `/adminbp`.*

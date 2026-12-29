@@ -9,7 +9,7 @@ export const DEFAULT_SITE: SiteSettings = {
   hotline: "08.86.86.87.86",
   hotlineRaw: "0886868786",
   email: "info@hethongnhakhoadangkhoa.vn",
-  website: "hethongnhakhoadangkhoa.vn",
+  website: "hethongnhakhoadrkhoa.com",
   address: "345 - 347 Điện Biên Phủ, Khu Phố Ninh Phúc, Phường Ninh Thạnh, Tỉnh Tây Ninh",
   hours: BRAND_HOURS_SUMMARY,
   facebook: "https://www.facebook.com/htnhakhoadangkhoa.vn",

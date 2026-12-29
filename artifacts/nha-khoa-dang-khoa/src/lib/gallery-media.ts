@@ -7,29 +7,48 @@ const vid = (name: string) => `/videos/${name}`;
 export const GALLERY_WATERMARK_LOGO = "/images/watermark-logo.png";
 
 /**
- * Gallery công khai — đã bỏ ảnh có BS. Nguyễn Đăng Khoa.
- * Giữ ảnh khách hàng / không gian phòng khám.
+ * Gallery công khai — ảnh case và nụ cười với thương hiệu Nha Khoa DR. Khoa.
  */
 export const GALLERY_IMAGES: GalleryImage[] = [
   {
-    id: "img-11",
-    src: img("1781838536047_5777623190452523323_5777623190452523323_9d421c6908e76f0020947751ae2ed8c7.jpg"),
-    alt: "Khách hàng tại quầy lễ tân Nha Khoa DR. Khoa",
+    id: "img-case-lat",
+    src: img("case-dam-thi-lat.jpg"),
+    alt: "Đàm Thị Lát sau điều trị tại Nha Khoa DR. Khoa",
   },
   {
-    id: "img-12",
-    src: img("1781838541434_5777623190452523323_5777623190452523323_f6a43f3dc2a0d7ae1cc0761474951011.jpg"),
-    alt: "Khách hàng trải nghiệm tại Nha Khoa DR. Khoa",
+    id: "img-case-tam",
+    src: img("case-huynh-thi-thu-tam.jpg"),
+    alt: "Huỳnh Thị Thu Tâm sau điều trị tại Nha Khoa DR. Khoa",
   },
   {
-    id: "img-14",
-    src: img("1781838690323_5777623190452523323_5777623190452523323_768505ac86c1ae09a183abd8c997c25e.jpg"),
-    alt: "Hành trình thay đổi diện mạo — niềng răng",
+    id: "img-case-zirconia",
+    src: img("case-rang-su-zirconia.jpg"),
+    alt: "Nụ cười mới với răng sứ zirconia tại Nha Khoa DR. Khoa",
   },
   {
-    id: "img-15",
-    src: img("z7626539459754_a72a7226eec5a1d8c071f67e0327e544.jpg"),
-    alt: "Khách hàng phục hình thẩm mỹ tại Nha Khoa DR. Khoa",
+    id: "img-case-nam",
+    src: img("case-nam-after.jpg"),
+    alt: "Khách hàng sau phục hình tại Nha Khoa DR. Khoa",
+  },
+  {
+    id: "img-case-truoc-sau",
+    src: img("case-truoc-sau.jpg"),
+    alt: "Kết quả trước và sau điều trị tại Nha Khoa DR. Khoa",
+  },
+  {
+    id: "img-case-nu",
+    src: img("case-nu-after.jpg"),
+    alt: "Khách hàng sau tẩy trắng và phục hình tại Nha Khoa DR. Khoa",
+  },
+  {
+    id: "img-smile-01",
+    src: img("smile-01.jpg"),
+    alt: "Nụ cười sau điều trị tại Nha Khoa DR. Khoa",
+  },
+  {
+    id: "img-smile-02",
+    src: img("smile-02.jpg"),
+    alt: "Nụ cười thẩm mỹ tại Nha Khoa DR. Khoa",
   },
 ];
 

@@ -97,7 +97,7 @@ Cho **mỗi** project:
 | `ADMIN_API_KEY` | Chuỗi bí mật dài (ví dụ `dk-admin-xxxxxxxx`) |
 | `RESEND_API_KEY` | Key từ [resend.com](https://resend.com) (API Keys) — gửi email khi có lịch mới |
 | `NOTIFY_EMAIL` | Gmail nhận thông báo (vd. `ban@gmail.com`) |
-| `MAIL_FROM` | Tùy chọn. Mặc định: `Nha khoa Đăng Khoa <onboarding@resend.dev>` |
+| `MAIL_FROM` | Tùy chọn. Mặc định: `Nha Khoa DR. Khoa <onboarding@resend.dev>` |
 
 **Không** thêm `VITE_*` vào project API.
 

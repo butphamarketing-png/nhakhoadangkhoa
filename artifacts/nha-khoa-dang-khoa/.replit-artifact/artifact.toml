@@ -1,6 +1,6 @@
 kind = "web"
 previewPath = "/"
-title = "Nha Khoa Đăng Khoa"
+title = "Nha Khoa DR. Khoa"
 version = "1.0.0"
 id = "artifacts/nha-khoa-dang-khoa"
 router = "path"
